@@ -1,0 +1,32 @@
+# Configuração do site na Cloudflare.
+# Aqui não existe nenhum segredo: a chave do admin fica só no painel da Cloudflare.
+
+name = "__NOME_DO_PROJETO__"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+# Endereço grátis: __NOME_DO_PROJETO__.<sua-conta>.workers.dev
+# Com domínio próprio, troque para false e ative as rotas abaixo: o admin fica com uma porta só.
+workers_dev = true
+preview_urls = false
+# routes = [{ pattern = "seudominio.com.br", custom_domain = true }]
+
+[vars]
+NOME_PROJETO = "__NOME_DO_PROJETO__"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+# O código roda antes de tudo, menos dos arquivos fixos (foto, CSS e JS do admin), que saem com os
+# cabeçalhos de segurança de public/_headers.
+run_worker_first = ["/*", "!/estatico/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "__NOME_DO_PROJETO__"
+# Antes de publicar, troque "local" pelo ID que a Cloudflare mostra ao criar o banco (o ID não é segredo).
+database_id = "local"
+migrations_dir = "migrations"
+
+[observability]
+enabled = true

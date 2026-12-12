@@ -1,0 +1,37 @@
+{
+  "nome": "Padaria Sol",
+  "frase": "Pão quente em Boa Viagem, no Espinheiro e em Olinda",
+  "imagem": "perfil.png",
+  "cores": {
+    "fundo": "#143329",
+    "botoes": "#dcecbf",
+    "destaque": "#7fba24"
+  },
+  "botoes": [
+    {
+      "titulo": "Encomende a cesta de Natal",
+      "apoio": "Veja o que vem na cesta e como pedir",
+      "link": "https://www.exemplo.com.br/cesta-de-natal",
+      "destaque": true
+    },
+    {
+      "titulo": "Cardápio",
+      "apoio": "Pães, bolos e salgados",
+      "link": "https://www.exemplo.com.br/cardapio"
+    },
+    {
+      "titulo": "Pedir no WhatsApp",
+      "apoio": "Fale com a filial mais perto de você",
+      "link": "https://www.exemplo.com.br/whatsapp"
+    },
+    {
+      "titulo": "Endereços das filiais",
+      "apoio": "Boa Viagem, Espinheiro e Olinda",
+      "link": "https://www.exemplo.com.br/filiais"
+    },
+    {
+      "titulo": "Instagram",
+      "link": "https://www.exemplo.com.br/instagram"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "__NOME_DO_PROJETO__",
+  "private": true,
+  "type": "module",
+  "description": "Página de links com área de login (Cloudflare Workers + D1).",
+  "scripts": {
+    "provar": "node scripts/provar.mjs",
+    "verificar-tipos": "tsc --noEmit",
+    "testar": "node testes/seguranca.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261201.1",
+    "typescript": "7.0.2",
+    "wrangler": "4.173.1"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261208.1": true
+  }
+}

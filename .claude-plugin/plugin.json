@@ -1,0 +1,8 @@
+{
+  "name": "pagina-de-links",
+  "version": "1.0.0",
+  "description": "Cria a sua página de links, no estilo Linktree, com foto, cores e botões. Skill do Claude em português.",
+  "author": { "name": "Pedro Simões" },
+  "license": "MIT",
+  "keywords": ["linktree", "pagina-de-links", "link-na-bio", "landing-page", "skill", "portugues"]
+}

@@ -1,0 +1,3 @@
+# Só o que está em public/ é servido. Esta lista é uma segunda trava.
+.*
+*.md

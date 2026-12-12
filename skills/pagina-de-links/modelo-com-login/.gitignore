@@ -1,0 +1,14 @@
+# Segredos: nunca vão para o Git. Ficam só na Cloudflare.
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+*.pem
+*.key
+
+# Gerados
+node_modules/
+.wrangler/
+dist/
+*.log
+.DS_Store

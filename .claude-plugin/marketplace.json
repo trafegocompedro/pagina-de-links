@@ -1,0 +1,13 @@
+{
+  "name": "pagina-de-links",
+  "owner": { "name": "Pedro Simões", "url": "https://github.com/trafegocompedro" },
+  "metadata": { "description": "Skill do Claude que cria uma página de links com foto, cores e botões." },
+  "plugins": [
+    {
+      "name": "pagina-de-links",
+      "source": "./",
+      "description": "Cria a sua página de links, no estilo Linktree, com foto, cores e botões.",
+      "version": "1.0.0"
+    }
+  ]
+}
